@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Digital – El Artesano</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  
+<link rel="icon" href="assets/img/elartersano.jpg" type="image/png">
+
+
+</head>
+<body>
+  <div class="hero">
+
+    <img class="logo" src="assets/img/elartersano.jpg" alt="El Artesano">
+    <h1 class="brand">El Artesano</h1>
+    <p class="tag">Quesos • Charcutería • Focaccias • Sándwiches • Smoothies • Vinos • Café</p>
+  </div>
+
+  <div class="wrap">
+
+    <h2 class="section">Smoothies <small style="color:#8b7a70;font-weight:500;">(sin azúcar añadida)</small></h2>
+    <p class="desc">Base: Agua $80 · Leche entera/deslactosada $85 · Kéfir $120</p>
+    <section class="grid" id="smoothies"></section>
+
+    <h2 class="section">Para Beber</h2>
+    <section class="grid" id="bebidas"></section>
+
+    <h2 class="section">Ensaladas</h2>
+    <p class="desc">Aderezos: Miel–Mostaza · Ajo–Cilantro — Extras: Aguacate +20 · Atún +25 · Salmón +35 · Cabra +18 · Pavo +20 · Panela +25 · Manchego +15 · Champiñones +20</p>
+    <section class="grid" id="ensaladas"></section>
+
+    <h2 class="section">Focaccias</h2>
+    <section class="grid" id="focaccias"></section>
+
+    <h2 class="section">Sándwiches</h2>
+    <p class="desc">Pan: Bagel (+$10) · Multigrano · Sourdough — Aderezo: Miel–Mostaza · Ajo–Cilantro</p>
+    <section class="grid" id="sandwiches"></section>
+
+    <h2 class="section">Pizza Pita</h2>
+    <section class="grid" id="pizzapita"></section>
+
+    <!-- Cart bar -->
+    <div class="bar" id="cartBar">
+      <span class="chip" id="cartCount">0 artículos</span>
+      <strong id="cartTotal">$0</strong>
+      <div style="display:flex; gap:8px;">
+        <button class="ghost" id="btnVerCarrito">Ver carrito</button>
+        <button id="btnPagar">Pagar ahora</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Modal -->
+  <div class="overlay" id="overlay">
+    <div class="modal">
+      <h3 id="modTitle">Personalizar</h3>
+      <p class="sub" id="modDesc"></p>
+      <div id="modContent"></div>
+      <div class="modal-actions">
+        <button class="x" id="modCancel">Cancelar</button>
+        <button id="modAdd">Agregar</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

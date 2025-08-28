@@ -1,0 +1,51 @@
+:root{
+  --primary:#6A4E42; --accent:#C08B5C; --bg:#FBF7F2; --card:#ffffff; --muted:#777; --ink:#2B2B2B; --line:#EAE4DC;
+}
+*{ box-sizing:border-box }
+body{ margin:0; background:var(--bg); color:var(--ink); font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+/* Header / hero */
+.hero{
+  background:linear-gradient(180deg, rgba(106,78,66,.12), rgba(106,78,66,0));
+  padding:28px 16px 14px;
+  text-align:center;
+  border-bottom:1px solid var(--line);
+}
+.brand{ font-family:"Libre Baskerville", serif; font-size:34px; letter-spacing:.5px; margin:0; color:var(--primary);}
+.tag{ margin:6px 0 0; color:#856d61; }
+.hero img.logo{ width:72px; height:72px; object-fit:cover; border-radius:50%; border:2px solid var(--line); box-shadow:0 6px 18px rgba(0,0,0,.06); margin-bottom:6px; }
+/* Sections */
+.wrap{ max-width:1080px; margin:0 auto; padding:16px; }
+h2.section{ font-family:"Libre Baskerville", serif; color:#3a2f2a; margin:22px 4px 6px; letter-spacing:.3px; }
+p.desc{ margin:0 4px 8px; color:#6d5b53 }
+/* Cards */
+.grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+.card{ background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; box-shadow:0 4px 20px rgba(0,0,0,.04); display:flex; flex-direction:column; }
+.thumb{ width:100%; aspect-ratio: 16/11; object-fit:cover; background:#ddd; }
+.content{ padding:12px 14px; display:flex; flex-direction:column; gap:6px; }
+.title{ font-weight:700; letter-spacing:.2px; }
+.meta{ color:#8b7a70; font-size:13px; }
+.actions{ margin-top:6px; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.price{ color:var(--primary); font-weight:800; }
+button{ background:var(--primary); color:#fff; border:0; border-radius:10px; padding:10px 12px; font-weight:700; cursor:pointer; }
+button:hover{ filter:brightness(1.06) }
+.ghost{ background:#fff; color:var(--primary); border:1px solid var(--primary) }
+/* Cart bar */
+.bar{ position:sticky; bottom:10px; left:0; right:0; margin: 18px 16px 10px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px; display:none; gap:10px; align-items:center; justify-content:space-between; box-shadow:0 14px 36px rgba(0,0,0,.10);}
+.chip{ background:#F1E7E1; color:var(--primary); padding:6px 10px; border-radius:999px; font-weight:700; }
+/* Modal sheet */
+.overlay{ position:fixed; inset:0; background:rgba(0,0,0,.45); display:none; align-items:flex-end; justify-content:center; z-index:50; }
+.overlay.show{ display:flex; }
+.modal{ width:100%; max-width:560px; background:#fff; border-radius:18px 18px 0 0; border:1px solid var(--line); box-shadow:0 -10px 30px rgba(0,0,0,.23); padding:16px; }
+.modal h3{ margin:4px 0; font-family:"Libre Baskerville", serif; color:#2d2420 }
+.modal .sub{ margin:0 0 8px; color:#6d5b53 }
+.opt-group{ border-top:1px solid var(--line); padding-top:10px; margin-top:10px; }
+.opt-title{ font-weight:800; color:#3a2f2a; margin-bottom:8px; }
+.opt{ display:flex; align-items:center; gap:10px; padding:8px 0; }
+.opt label{ display:flex; justify-content:space-between; width:100%; cursor:pointer; }
+.opt small{ color:#7a6a62 }
+.modal-actions{ display:flex; gap:10px; margin-top:12px; }
+.x{ background:#fff; color:#444; border:1px solid #ccc; }
+
+.actions { flex-wrap: wrap; }
+.actions .price { min-width: 110px; }
+
